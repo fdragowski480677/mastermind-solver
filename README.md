@@ -75,3 +75,7 @@ The opening is fixed at one pair plus three other colours (`11234`). Five differ
 - `solver.js`: the engine, usable on its own with `require('./solver')`
 - `mastermind.js`: the terminal program
 - `solver.test.js`: tests, run with `npm test`
+
+## License
+
+[MIT](LICENSE)
