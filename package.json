@@ -1,0 +1,10 @@
+{
+  "name": "mastermind-solver",
+  "version": "1.0.0",
+  "description": "Terminal Mastermind solver that picks the guess with the most expected information",
+  "main": "solver.js",
+  "bin": { "mastermind": "mastermind.js" },
+  "scripts": { "start": "node mastermind.js", "test": "node --test", "bench": "node mastermind.js bench" },
+  "engines": { "node": ">=18" },
+  "private": true
+}
